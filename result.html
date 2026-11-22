@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exam Result</title>
+<link rel="stylesheet" href="css/result.css">
+</head>
+<body>
+
+<div class="result-wrapper">
+
+    <header class="result-header">
+        <div class="result-brand">EXAMDESK</div>
+        <span>IT Tools Assessment</span>
+    </header>
+
+    <main class="result-card">
+
+        <div class="result-icon">✓</div>
+
+        <h1>Examination Completed!</h1>
+        <p class="result-subtitle">
+            Aapka examination successfully submit ho gaya.
+        </p>
+
+        <div class="student-result-info">
+            <h3 id="resultName"></h3>
+            <p id="resultRoll"></p>
+        </div>
+
+        <div class="score-box">
+            <span>Your Score</span>
+            <h2 id="score"></h2>
+            <p id="percentage"></p>
+        </div>
+
+        <div class="result-grid">
+
+            <div class="stat-box">
+                <span>Correct</span>
+                <h3 id="correct"></h3>
+            </div>
+
+            <div class="stat-box">
+                <span>Incorrect</span>
+                <h3 id="incorrect"></h3>
+            </div>
+
+            <div class="stat-box">
+                <span>Unattempted</span>
+                <h3 id="unattempted"></h3>
+            </div>
+
+            <div class="stat-box">
+                <span>Attempted</span>
+                <h3 id="attempted"></h3>
+            </div>
+
+        </div>
+
+        <button onclick="window.location.href='index.html'">
+            Back to Student Login
+        </button>
+
+    </main>
+
+</div>
+
+<script src="js/result.js"></script>
+</body>
+</html>

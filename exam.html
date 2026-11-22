@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Tools MCQ Exam</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/exam.css">
+</head>
+<body>
+
+    <header class="exam-header">
+        <div class="brand">
+            <h2>IT Tools Examination</h2>
+            <p>Online MCQ Test</p>
+        </div>
+
+        <div class="timer-box">
+            <span>Time Remaining</span>
+            <h2 id="overallTimer">90:00</h2>
+        </div>
+    </header>
+
+    <main class="exam-container">
+
+        <section class="exam-info">
+            <div>
+                <h3 id="studentName">Student Name</h3>
+                <p id="studentRoll">Roll Number</p>
+            </div>
+            <span class="exam-badge">IT Tools</span>
+        </section>
+
+        <section class="question-card">
+
+            <div class="question-top">
+                <span id="questionNumber">Question 1 / 100</span>
+
+                <div class="question-timer">
+                    <span id="questionTimer">30</span> Sec
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <h2 id="questionText">Loading Question...</h2>
+
+            <div id="optionsContainer" class="options-container">
+                <!-- Options will be loaded through JavaScript -->
+            </div>
+
+            <div class="exam-actions">
+                <button id="skipBtn" class="skip-btn">Skip</button>
+                <button id="nextBtn" class="next-btn">Save & Next</button>
+            </div>
+
+        </section>
+
+        <div class="submit-section">
+            <button id="submitBtn" class="submit-exam-btn">
+                Submit Examination
+            </button>
+        </div>
+
+    </main>
+
+    <script src="js/questions.js"></script>
+<script src="js/exam.js"></script>
+
+
+</body>
+</html>

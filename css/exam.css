@@ -1,0 +1,360 @@
+
+/* ==============================
+   EXAM HEADER
+============================== */
+
+.exam-header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.brand h2 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.brand p {
+    margin: 6px 0 0;
+    color: #dbeafe;
+}
+
+.timer-box {
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 12px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.timer-box span {
+    font-size: 13px;
+    color: #dbeafe;
+}
+
+.timer-box h2 {
+    margin: 5px 0 0;
+    font-size: 27px;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.exam-container {
+    width: min(950px, 92%);
+    margin: 35px auto;
+}
+
+/* ==============================
+   STUDENT INFO
+============================== */
+
+.exam-info {
+    background: white;
+    border-radius: 15px;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    margin-bottom: 25px;
+}
+
+.exam-info h3 {
+    margin: 0;
+    color: #172554;
+}
+
+.exam-info p {
+    margin: 6px 0 0;
+    color: #64748b;
+}
+
+.exam-badge {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* ==============================
+   QUESTION CARD
+============================== */
+
+.question-card {
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+    animation: cardAppear 0.4s ease;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.question-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 15px;
+}
+
+#questionNumber {
+    color: #1e40af;
+    font-weight: bold;
+}
+
+.question-timer {
+    background: #fff7ed;
+    color: #ea580c;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#questionTimer {
+    font-size: 20px;
+}
+
+/* ==============================
+   PROGRESS BAR
+============================== */
+
+.progress-track {
+    height: 8px;
+    width: 100%;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 28px;
+}
+
+.progress-bar {
+    width: 1%;
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* ==============================
+   QUESTION TEXT
+============================== */
+
+#questionText {
+    color: #1e293b;
+    font-size: 22px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   OPTIONS
+============================== */
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    background: #ffffff;
+}
+
+.option:hover {
+    border-color: #60a5fa;
+    background: #eff6ff;
+    transform: translateX(3px);
+}
+
+.option.selected {
+    border-color: #2563eb;
+    background: #eff6ff;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.10);
+}
+
+.option input {
+    accent-color: #2563eb;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.option label {
+    cursor: pointer;
+    width: 100%;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   ACTION BUTTONS
+============================== */
+
+.exam-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.exam-actions button,
+.submit-exam-btn {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.skip-btn {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.skip-btn:hover {
+    background: #e2e8f0;
+    transform: translateY(-2px);
+}
+
+.next-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.next-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* ==============================
+   SUBMIT BUTTON
+============================== */
+
+.submit-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.submit-exam-btn {
+    background: #dc2626;
+    color: white;
+    width: 100%;
+}
+
+.submit-exam-btn:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(220, 38, 38, 0.20);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .exam-header {
+        padding: 18px 5%;
+    }
+
+    .brand h2 {
+        font-size: 19px;
+    }
+
+    .timer-box {
+        padding: 10px 14px;
+    }
+
+    .timer-box h2 {
+        font-size: 22px;
+    }
+
+    .exam-container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .question-card {
+        padding: 22px 18px;
+    }
+
+    #questionText {
+        font-size: 19px;
+    }
+
+    .option {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .exam-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .timer-box {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .timer-box h2 {
+        margin: 0;
+    }
+
+    .exam-info {
+        padding: 18px;
+    }
+
+    .question-top {
+        align-items: flex-start;
+    }
+
+    .exam-actions {
+        flex-direction: column;
+    }
+
+    .exam-actions button {
+        width: 100%;
+    }
+
+    #questionText {
+        font-size: 18px;
+    }
+}

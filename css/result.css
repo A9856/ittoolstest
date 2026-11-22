@@ -1,0 +1,166 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    background: #f2f5fb;
+    color: #17243b;
+}
+
+.result-wrapper {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #657895;
+    margin-bottom: 30px;
+}
+
+.result-brand {
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #192d62;
+}
+
+.result-card {
+    background: white;
+    border: 1px solid #dce4f2;
+    border-radius: 28px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(30,50,100,.05);
+    animation: resultEnter .6s ease;
+}
+
+@keyframes resultEnter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #e2f8eb;
+    color: #16a34a;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    margin: 0 auto 20px;
+}
+
+.result-card h1 {
+    font-size: 30px;
+}
+
+.result-subtitle {
+    margin: 15px 0 30px;
+    color: #647895;
+}
+
+.student-result-info {
+    padding: 20px;
+    background: #f4f7fc;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.student-result-info p {
+    margin-top: 8px;
+    color: #647895;
+}
+
+.score-box {
+    padding: 30px;
+    background: linear-gradient(135deg, #192d62, #3458df);
+    border-radius: 20px;
+    color: white;
+}
+
+.score-box h2 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.score-box p {
+    color: #e2eaff;
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-box {
+    background: #f4f7fc;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.stat-box span {
+    font-size: 12px;
+    color: #647895;
+}
+
+.stat-box h3 {
+    margin-top: 10px;
+    font-size: 26px;
+}
+
+.result-card button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    background: #3458df;
+    color: white;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.result-card button:hover {
+    background: #2446c4;
+    transform: translateY(-2px);
+}
+
+@media(max-width:600px) {
+    .result-wrapper {
+        padding: 12px;
+    }
+
+    .result-card {
+        padding: 25px;
+    }
+
+    .result-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .result-card h1 {
+        font-size: 24px;
+    }
+
+    .score-box h2 {
+        font-size: 36px;
+    }
+}

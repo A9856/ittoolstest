@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ExamDesk | IT Tools</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="login-wrapper">
+
+<section class="welcome-panel">
+    <div class="brand">
+        <span class="brand-icon">E</span>
+        <span>EXAMDESK</span>
+    </div>
+
+    <div class="welcome-content">
+        <span class="panel-label">NIELIT O LEVEL PRACTICE</span>
+
+        <h1>Learn better.<br>Test smarter.</h1>
+
+        <p class="welcome-description">
+            LibreOffice Writer aur Calc ki focused practice
+            ke liye aapka assessment workspace.
+        </p>
+
+        <div class="exam-info">
+            <div class="info-card">
+                <h3>30 sec</h3>
+                <p>Per question</p>
+            </div>
+
+            <div class="info-card">
+                <h3>90 min</h3>
+                <p>Overall limit</p>
+            </div>
+
+            <div class="info-card">
+                <h3>100</h3>
+                <p>Questions</p>
+            </div>
+        </div>
+
+        <div class="instruction">
+            <span class="instruction-icon">i</span>
+            <p>
+                Har question ke baad Save &amp; Next karein.
+                Time khatam hone par question automatically change hoga.
+            </p>
+        </div>
+    </div>
+
+    <div class="panel-footer">
+        <span>Practice with confidence.</span>
+        <span>IT Tools Assessment</span>
+    </div>
+</section>
+
+
+<section class="login-panel">
+    <div class="login-card">
+
+        <div class="login-heading">
+            <span class="section-label">STUDENT ACCESS</span>
+            <h2>Start your examination</h2>
+            <p>Apna naam aur roll number enter karein.</p>
+        </div>
+
+        <form id="studentForm">
+
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter full name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="rollNumber">Roll Number</label>
+                <input
+                    type="text"
+                    id="rollNumber"
+                    placeholder="Enter roll number"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="syllabus">Syllabus</label>
+                <input
+                    type="text"
+                    id="syllabus"
+                    value="IT Tools"
+                    readonly
+                >
+            </div>
+
+            <button type="submit" class="start-btn">
+                Start Examination
+                <span>&rarr;</span>
+            </button>
+        </form>
+
+        <div class="login-note">
+            <span>✓</span>
+            <p>
+                Aapko apne current examination ka result dikhaya jayega.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="login-footer">
+        <span>EXAMDESK</span>
+        <span>IT Tools Student Portal</span>
+    </div>
+</section>
+
+</main>
+
+<script src="js/login.js"></script>
+</body>
+</html>

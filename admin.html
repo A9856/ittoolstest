@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | ExamDesk</title>
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<!-- ADMIN LOGIN -->
+<section id="adminLogin" class="admin-login-wrapper">
+
+    <div class="admin-login-card">
+
+        <div class="admin-logo">E</div>
+
+        <span class="admin-label">ADMIN ACCESS</span>
+
+        <h1>Welcome Admin</h1>
+        <p>Login to manage student examination records.</p>
+
+        <form id="adminForm">
+
+            <label for="adminUsername">Username</label>
+            <input
+                type="text"
+                id="adminUsername"
+                placeholder="Enter username"
+                required
+            >
+
+            <label for="adminPassword">Password</label>
+            <input
+                type="password"
+                id="adminPassword"
+                placeholder="Enter password"
+                required
+            >
+
+            <button type="submit">Login to Dashboard</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="dashboard" hidden>
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <span class="brand-icon">E</span>
+            <span>EXAMDESK</span>
+        </div>
+
+        <nav>
+            <a href="#overview" class="active">Dashboard</a>
+            <a href="#students">Student Records</a>
+            <a href="#leaderboard">Top 10 Students</a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            Logout
+        </button>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <span class="admin-label">ADMIN PANEL</span>
+                <h1>Dashboard Overview</h1>
+            </div>
+
+            <span class="admin-chip">Administrator</span>
+        </header>
+
+
+        <!-- STATISTICS -->
+        <section id="overview" class="stats-grid">
+
+            <div class="dashboard-stat">
+                <span>Total Students</span>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="dashboard-stat">
+                <span>Highest Score</span>
+                <h2 id="highestScore">0</h2>
+            </div>
+
+            <div class="dashboard-stat">
+                <span>Average Score</span>
+                <h2 id="averageScore">0</h2>
+            </div>
+
+            <div class="dashboard-stat">
+                <span>Completed Exams</span>
+                <h2 id="completedExams">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- TOP 10 -->
+        <section id="leaderboard" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="admin-label">PERFORMANCE</span>
+                    <h2>Top 10 Students</h2>
+                </div>
+            </div>
+
+            <div id="leaderboardContainer" class="leaderboard"></div>
+
+        </section>
+
+
+        <!-- STUDENT RECORDS -->
+        <section id="students" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="admin-label">EXAM DATABASE</span>
+                    <h2>Student Records</h2>
+                </div>
+            </div>
+
+            <input
+                type="search"
+                id="searchStudent"
+                class="search-box"
+                placeholder="Search by name or roll number..."
+            >
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Roll Number</th>
+                            <th>Score</th>
+                            <th>Percentage</th>
+                            <th>Correct</th>
+                            <th>Incorrect</th>
+                            <th>Unattempted</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable"></tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</section>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

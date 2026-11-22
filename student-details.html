@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Details</title>
+<link rel="stylesheet" href="css/admin.css">
+<style>
+    .details-card {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 35px;
+        background: white;
+        border: 1px solid #dce4f2;
+        border-radius: 25px;
+    }
+
+    .details-card h1 {
+        margin-bottom: 25px;
+    }
+
+    .details-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin: 25px 0;
+    }
+
+    .detail-stat {
+        background: #f4f7fc;
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .detail-stat p {
+        color: #647895;
+        font-size: 13px;
+    }
+
+    .detail-stat h2 {
+        margin-top: 10px;
+    }
+
+    .back-link {
+        display: inline-block;
+        padding: 12px 18px;
+        background: #3458df;
+        color: white;
+        text-decoration: none;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    @media(max-width:600px) {
+        .details-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<main class="details-card">
+
+    <span class="admin-label">STUDENT PERFORMANCE</span>
+
+    <h1>Student Examination Details</h1>
+
+    <div id="studentDetails"></div>
+
+    <a href="admin.html" class="back-link">
+        Back to Dashboard
+    </a>
+
+</main>
+
+<script src="js/student-details.js"></script>
+</body>
+</html>
