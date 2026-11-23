@@ -7,9 +7,9 @@ window. questions = [
   },
   {
     id: 2,
-    question: "LibreOffice Writer mein text Bold karne ka shortcut kya hai?",
-    options: ["Ctrl + B", "Ctrl + I", "Ctrl + U", "Ctrl + P"],
-    answer: "Ctrl + B"
+    question: "Shortcut key for manage template in LibreOffice Writer____",
+    options: ["Ctrl + B", "Ctrl + Shift + N", "Ctrl + Shift + O", "None of the above"],
+    answer: "Ctrl + Shift + N"
   },
   {
     id: 3,
@@ -61,15 +61,15 @@ window. questions = [
   },
   {
     id: 11,
-    question: "LibreOffice Writer mein italic text karne ka shortcut kya hai?",
-    options: ["Ctrl + B", "Ctrl + I", "Ctrl + U", "Ctrl + E"],
-    answer: "Ctrl + I"
+    question: "Shortcut key used for line break in LibreOffice writer is ____?",
+    options: ["Ctrl + M", "Ctrl + P", "Shift + Enter", "Ctrl + O"],
+    answer: "Shift + Enter"
   },
   {
     id: 12,
-    question: "LibreOffice Writer mein underline karne ka shortcut kya hai?",
-    options: ["Ctrl + U", "Ctrl + B", "Ctrl + L", "Ctrl + J"],
-    answer: "Ctrl + U"
+    question: "Which of the following key is used for align left of the text in LibreOffice?",
+    options: ["Ctrl + M", "Ctrl + P", "Ctrl + L", "Ctrl + )"],
+    answer: "Ctrl + L"
   },
   {
     id: 13,
@@ -85,9 +85,9 @@ window. questions = [
   },
   {
     id: 15,
-    question: "LibreOffice Writer mein document save karne ka shortcut kya hai?",
-    options: ["Ctrl + S", "Ctrl + P", "Ctrl + O", "Ctrl + X"],
-    answer: "Ctrl + S"
+    question: "What is the minimum font size in LibreOffice writer ?",
+    options: [" 1 ", " 2 ", " 3 ", " 4 "],
+    answer: " 2 "
   },
   {
     id: 16,
@@ -97,21 +97,21 @@ window. questions = [
   },
   {
     id: 17,
-    question: "LibreOffice Writer mein Print command ka shortcut kya hai?",
-    options: ["Ctrl + S", "Ctrl + P", "Ctrl + F", "Ctrl + D"],
-    answer: "Ctrl + P"
+    question: "What is the maximum font size in LibreOffice Writer ?",
+    options: [" 999.9 ", " 80 ", " 100 ", " 200 "],
+    answer: " 999.9 "
   },
   {
     id: 18,
     question: "LibreOffice Calc mein MAX function kya karta hai?",
-    options: ["Minimum value deta hai", "Maximum value deta hai", "Total deta hai", "Text count karta hai"],
-    answer: "Maximum value deta hai"
+    options: ["Minimum value deta hai", "large value deta hai", "Total deta hai", "Text count karta hai"],
+    answer: "Large value deta hai"
   },
   {
     id: 19,
     question: "LibreOffice Calc mein MIN function kya karta hai?",
-    options: ["Highest value deta hai", "Lowest value deta hai", "Total deta hai", "Average deta hai"],
-    answer: "Lowest value deta hai"
+    options: ["Highest value deta hai", "Smallest value deta hai", "Total deta hai", "Average deta hai"],
+    answer: "Smallest value deta hai"
   },
   {
     id: 20,
@@ -133,9 +133,9 @@ window. questions = [
   },
   {
     id: 23,
-    question: "LibreOffice Writer mein text ko Justify align karne ka shortcut kya hai?",
-    options: ["Ctrl + L", "Ctrl + E", "Ctrl + J", "Ctrl + R"],
-    answer: "Ctrl + J"
+    question: "Shortcut key for insert table in LibreOffice writer ?",
+    options: ["Ctrl + F7", "Ctrl + F12", "Ctrl + F8", "Ctrl + F9"],
+    answer: "Ctrl + F12"
   },
   {
     id: 24,
@@ -151,9 +151,9 @@ window. questions = [
   },
   {
     id: 26,
-    question: "LibreOffice Calc mein A$1 kis type ka reference hai?",
-    options: ["Relative reference", "Absolute reference", "Mixed reference", "Invalid reference"],
-    answer: "Mixed reference"
+    question: "Print Preview shortcut key is ______ in LibreOffice writer ?",
+    options: ["Ctrl + Shift + O", "Ctrl + Shift + P", "Ctrl + Shift + S", "Ctrl + Shift + U"],
+    answer: "Ctrl + Shift + O"
   },
   {
     id: 27,
@@ -193,15 +193,15 @@ window. questions = [
   },
   {
     id: 33,
-    question: "LibreOffice Writer mein page break insert karne ka shortcut kya hai?",
-    options: ["Ctrl + Enter", "Ctrl + Shift", "Alt + Enter", "Shift + Enter"],
-    answer: "Ctrl + Enter"
+    question: "Shortcut key for increase the font size in libreOffice Writer is …….?",
+    options: ["Ctrl + ]", "Ctrl + [", "Ctrl + [", "Ctrl + ]"],
+    answer: "Ctrl + ]"
   },
   {
     id: 34,
-    question: "LibreOffice Calc mein CONCATENATE function ka use kya hai?",
-    options: ["Numbers divide karna", "Text ko combine karna", "Numbers add karna", "Date calculate karna"],
-    answer: "Text ko combine karna"
+    question: "Shortcut key is _____ to open a document in LiberOffice Writer.?",
+    options: ["Ctrl + Q", "Ctrl + O", "Ctrl + H", "Ctrl + P"],
+    answer: "Ctrl + O"
   },
   {
     id: 35,
@@ -212,26 +212,26 @@ window. questions = [
   {
     id: 36,
     question: "LibreOffice Calc mein chart insert karne ke liye kaunsa menu use hota hai?",
-    options: ["Insert", "Tools", "Edit", "Window"],
-    answer: "Insert"
+    options: ["Tools", "Edit", "Window","None of these"],
+    answer: "None of these"
   },
   {
     id: 37,
-    question: "LibreOffice Calc mein ROUND function ka use kya hai?",
-    options: ["Number ko round karna", "Text ko uppercase karna", "Date calculate karna", "Cell delete karna"],
-    answer: "Number ko round karna"
+    question: "FootNote is located at ______ in LibreOffice Writer.?",
+    options: ["Header of Page", "Middle of Page", "Bottom of Page", "None of the above"],
+    answer: "bottom of Page"
   },
   {
     id: 38,
-    question: "LibreOffice Writer mein text ko Left align karne ka shortcut kya hai?",
-    options: ["Ctrl + L", "Ctrl + E", "Ctrl + R", "Ctrl + J"],
-    answer: "Ctrl + L"
+    question: "What is the shortcut key to bullet off in LibreOffice Writer?",
+    options: ["F12", " Shift + F12", "Ctrl + F12", "None of these"],
+    answer: "Shift +F12"
   },
   {
     id: 39,
-    question: "LibreOffice Calc mein TODAY() function kya return karta hai?",
-    options: ["Current time", "Current date", "Current month only", "Current year only"],
-    answer: "Current date"
+    question: "LibreOffice Calc mein TODAY()and Now() function kya return karta hai?",
+    options: ["Current time", "Current date", "Both A and B", "None of these"],
+    answer: "None of these"
   },
   {
     id: 40,
@@ -243,31 +243,31 @@ window. questions = [
     id: 41,
     question: "LibreOffice Calc mein MOD function ka use kya hai?",
     options: ["Division ka remainder nikalna", "Maximum nikalna", "Average nikalna", "Text count karna"],
-    answer: "Division ka remainder nikalna"
+    answer: "remainder nikalna"
   },
   {
     id: 42,
-    question: "LibreOffice Writer mein Ctrl + Z ka use kya hai?",
-    options: ["Redo", "Undo", "Save", "Print"],
-    answer: "Undo"
+    question: "In which menu is the word count option in LibreOffice Writer?",
+    options: ["Table", "Tools", "File", "None of these"],
+    answer: "Tools"
   },
   {
     id: 43,
     question: "LibreOffice Calc mein Ctrl + 1 ka use kya hai?",
-    options: ["Format Cells dialog open karna", "Save file", "Print file", "Insert chart"],
+    options: ["Format Cells dialog open karna", "Help Menu", "Close menu", "Inser Signature"],
     answer: "Format Cells dialog open karna"
   },
   {
     id: 44,
-    question: "LibreOffice Writer mein Ctrl + A ka use kya hai?",
-    options: ["Select all", "Save", "Print", "Open"],
-    answer: "Select all"
+    question: "Which is the type of page orientation in LibreOffice Writer?",
+    options: ["Portrait", "Landscape", "Slide", "Both Portrait & Landscape"],
+    answer: "Both Portrait & Landscape"
   },
   {
     id: 45,
     question: "LibreOffice Calc mein sorting ka use kya hai?",
-    options: ["Data ko order mein arrange karna", "Data delete karna", "File close karna", "Text bold karna"],
-    answer: "Data ko order mein arrange karna"
+    options: ["Data Sequence order", "Data delete", "File close", "Text align"],
+    answer: "Data Sequence order"
   },
   {
     id: 46,
@@ -302,8 +302,8 @@ window. questions = [
   {
     id: 51,
     question: "LibreOffice Calc mein COUNTIF function ka use kya hai?",
-    options: ["Condition ke according cells count karna", "Total nikalna", "Maximum nikalna", "Text combine karna"],
-    answer: "Condition ke according cells count karna"
+    options: ["Cells count according to condition", "Empty cell count krna", "Maximum nikalna", "Text combine karna"],
+    answer: "Cells count according to condition"
   },
   {
     id: 52,
@@ -319,27 +319,27 @@ window. questions = [
   },
   {
     id: 54,
-    question: "LibreOffice Writer mein Ctrl + O ka use kya hai?",
-    options: ["Open document", "Save document", "New document", "Print document"],
-    answer: "Open document"
+    question: "What is the default font size in LibreOffice Writer?",
+    options: ["10", "11", "2", "12"],
+    answer: "12"
   },
   {
     id: 55,
-    question: "LibreOffice Calc mein DCOUNT function kya karta hai?",
-    options: ["Database mein condition ke according numeric records count karta hai", "Text combine karta hai", "Maximum value deta hai", "Sheet delete karta hai"],
-    answer: "Database mein condition ke according numeric records count karta hai"
+    question: "What is the default margin in LibreOffice writer?",
+    options: ["1", "2", ".50", ".75"],
+    answer: ".75"
   },
   {
     id: 56,
     question: "LibreOffice Writer mein Ctrl + F ka use kya hai?",
-    options: ["Find text", "Replace text", "Save file", "Print file"],
-    answer: "Find text"
+    options: ["Find", "Replace", "Hyperlink", "Footer"],
+    answer: "Find"
   },
   {
     id: 57,
-    question: "LibreOffice Calc mein DCOUNTA function kya karta hai?",
-    options: ["Condition ke according non-empty records count karta hai", "Only numbers sum karta hai", "Date change karta hai", "Text uppercase karta hai"],
-    answer: "Condition ke according non-empty records count karta hai"
+    question: "Which of the following options will be used to change the printer related settings in LibreOffice Writer?",
+    options: ["Printer", "Print Preview", "Printer Setup", "Print setup"],
+    answer: "Printer Setup"
   },
   {
     id: 58,
@@ -355,15 +355,15 @@ window. questions = [
   },
   {
     id: 60,
-    question: "LibreOffice Writer mein Ctrl + End ka use kya hai?",
-    options: ["Document ke beginning mein jana", "Document ke end mein jana", "Current page delete karna", "Print karna"],
-    answer: "Document ke end mein jana"
+    question: "Where is the option to comment in LibreOffice write?",
+    options: ["Tools", "Styles", "Insert", "Format"],
+    answer: "Insert"
   },
   {
     id: 61,
-    question: "LibreOffice Calc mein DMIN function ka use kya hai?",
-    options: ["Criteria ke according minimum value nikalna", "Maximum value nikalna", "Total nikalna", "Text combine karna"],
-    answer: "Criteria ke according minimum value nikalna"
+    question: "Calc में TRUNC() फंक्शन का उपयोग किसलिए किया जाता है?",
+    options: ["संख्या को राउंड करने के लिए", "संख्या के दशमलव भाग को निर्धारित स्थान से काटने के लिए", "संख्या जोड़ने के लिए", "डेटा गिनने के लिए"],
+    answer: "संख्या के दशमलव भाग को निर्धारित स्थान से काटने के लिए"
   },
   {
     id: 62,
@@ -371,11 +371,11 @@ window. questions = [
     options: ["Hyperlink insert karna", "Bold karna", "Save karna", "Print karna"],
     answer: "Hyperlink insert karna"
   },
-  {
+   {
     id: 63,
-    question: "LibreOffice Calc mein LEFT function kya karta hai?",
-    options: ["Text ke left side se characters return karta hai", "Text ke right side se characters return karta hai", "Text uppercase karta hai", "Text delete karta hai"],
-    answer: "Text ke left side se characters return karta hai"
+    question: "Calc में LEFT() फंक्शन क्या करता है?",
+    options: ["दाईं ओर से अक्षर निकालता है", "बाईं ओर से अक्षर निकालता है", "अक्षर जोड़ता है", "अक्षर हटाता है"],
+    answer: "बाईं ओर से अक्षर निकालता है"
   },
   {
     id: 64,
@@ -383,23 +383,23 @@ window. questions = [
     options: ["Direct formatting clear karna", "Print karna", "Save karna", "New document banana"],
     answer: "Direct formatting clear karna"
   },
-  {
+   {
     id: 65,
-    question: "LibreOffice Calc mein RIGHT function kya karta hai?",
-    options: ["Text ke right side se characters return karta hai", "Text ke left side se characters return karta hai", "Text ko bold karta hai", "Text ko delete karta hai"],
-    answer: "Text ke right side se characters return karta hai"
+    question: "Calc में LEN() फंक्शन का उपयोग किसलिए किया जाता है?",
+    options: ["टेक्स्ट की लंबाई जानने के लिए", "टेक्स्ट हटाने के लिए", "टेक्स्ट जोड़ने के लिए", "टेक्स्ट बदलने के लिए"],
+    answer: "टेक्स्ट की लंबाई जानने के लिए"
   },
   {
     id: 66,
     question: "LibreOffice Writer mein Ctrl + Shift + P ka use kya hai?",
-    options: ["Superscript apply karna", "Print karna", "Save karna", "Page break insert karna"],
+    options: ["Superscript apply karna", "Print karna", "Print Preview", "Page break insert karna"],
     answer: "Superscript apply karna"
   },
-  {
+   {
     id: 67,
-    question: "LibreOffice Calc mein MID function ka use kya hai?",
-    options: ["Text ke beech se characters return karna", "Text ke left se characters return karna", "Text ke right se characters return karna", "Text ko delete karna"],
-    answer: "Text ke beech se characters return karna"
+    question: "Calc में PROPER() फंक्शन क्या करता है?",
+    options: ["हर शब्द के पहले अक्षर को बड़ा करता है", "सभी अक्षरों को छोटा करता है", "सभी अक्षरों को बड़ा करता है", "टेक्स्ट हटाता है"],
+    answer: "हर शब्द के पहले अक्षर को बड़ा करता है"
   },
   {
     id: 68,
@@ -407,29 +407,29 @@ window. questions = [
     options: ["Subscript apply karna", "Bold apply karna", "Save karna", "Page break insert karna"],
     answer: "Subscript apply karna"
   },
-  {
+   {
     id: 69,
-    question: "LibreOffice Calc mein PROPER function kya karta hai?",
-    options: ["Har word ka first letter capital karta hai", "Text lowercase karta hai", "Text uppercase karta hai", "Text count karta hai"],
-    answer: "Har word ka first letter capital karta hai"
+    question: "Calc में डेटा को आरोही या अवरोही क्रम में व्यवस्थित करने के लिए किसका उपयोग किया जाता है?",
+    options: ["Filter", "Pivot table", "Format", "None Of these"],
+    answer: "None of these"
   },
   {
     id: 70,
-    question: "LibreOffice Writer mein Ctrl + Shift + J ka use kya hai?",
-    options: ["Justify alignment", "Left alignment", "Right alignment", "Center alignment"],
-    answer: "Justify alignment"
+    question: "Calc में Pivot Table का उपयोग किसलिए किया जाता है?",
+    options: ["टेक्स्ट लिखने के लिए", "चित्र बनाने के लिए", "बड़े डेटा का सारांश और विश्लेषण करने के लिए", "फाइल बंद करने के लिए"],
+    answer: "बड़े डेटा का सारांश और विश्लेषण करने के लिए"
   },
   {
     id: 71,
-    question: "LibreOffice Calc mein UPPER function kya karta hai?",
-    options: ["Text uppercase karta hai", "Text lowercase karta hai", "Text combine karta hai", "Text count karta hai"],
-    answer: "Text uppercase karta hai"
+    question: "What is the default alignment of text in LibreOffice Writer?",
+    options: ["Right align", "Both A and C", "left Align", "mid align"],
+    answer: "left Align"
   },
   {
     id: 72,
-    question: "LibreOffice Writer mein Ctrl + R ka use kya hai?",
-    options: ["Right alignment", "Left alignment", "Center alignment", "Justify alignment"],
-    answer: "Right alignment"
+    question: "By default Line spacing in LibreOffice Writer is?",
+    options: ["1", "1.5", "2", "2.5"],
+    answer: "1"
   },
   {
     id: 73,
@@ -451,21 +451,21 @@ window. questions = [
   },
   {
     id: 76,
-    question: "LibreOffice Writer mein Ctrl + Shift + 1 ka use kya hai?",
-    options: ["Heading 1 style apply karna", "Save karna", "Print karna", "Find karna"],
-    answer: "Heading 1 style apply karna"
+    question: "Thesaurus option is in which menu of LibreOffice?",
+    options: ["Format", "view", "Tools", "Text"],
+    answer: "Tools"
   },
   {
     id: 77,
-    question: "LibreOffice Calc mein TRUNC function ka use kya hai?",
-    options: ["Number ke decimal part ko truncate karna", "Number round karna", "Text combine karna", "Date insert karna"],
-    answer: "Number ke decimal part ko truncate karna"
+    question: "Which shortcut key is used for full screen in LibreOffice?",
+    options: ["Ctrl + Shift + K", "Ctrl + Shift + J", "Shift  + J", "None of these"],
+    answer: "Ctrl + Shift + J"
   },
   {
     id: 78,
-    question: "LibreOffice Writer mein Ctrl + Shift + 2 ka use kya hai?",
-    options: ["Heading 2 style apply karna", "Heading 1 style apply karna", "Print karna", "Save karna"],
-    answer: "Heading 2 style apply karna"
+    question: "What is the shortcut key for clear format in LibreOffice Writer?",
+    options: ["Ctrl + C", "Ctrl + M", "Ctrl + Shift + M", "None of these"],
+    answer: "Ctrl + M"
   },
   {
     id: 79,
@@ -475,9 +475,9 @@ window. questions = [
   },
   {
     id: 80,
-    question: "LibreOffice Writer mein Ctrl + Shift + 3 ka use kya hai?",
-    options: ["Heading 3 style apply karna", "Heading 1 style apply karna", "Save karna", "Print karna"],
-    answer: "Heading 3 style apply karna"
+    question: "What is the shortcut key to close the current window in LibreOffice Writer?",
+    options: ["Ctrl + Q", "Ctrl + W", "Ctrl + T", "F4"],
+    answer: "Ctrl + W"
   },
   {
     id: 81,
@@ -487,15 +487,15 @@ window. questions = [
   },
   {
     id: 82,
-    question: "LibreOffice Writer mein Track Changes ka use kya hai?",
-    options: ["Document mein edits ko record aur review karna", "File print karna", "Page delete karna", "Font change karna"],
-    answer: "Document mein edits ko record aur review karna"
+    question: "Which Shortcut key is used for reach to last edit cell in LOC?",
+    options: ["Ctrl + Home","Ctrl + End","Alt + Ctrl + O"],
+    answer: "Ctrl + End"
   },
   {
     id: 83,
-    question: "LibreOffice Calc mein Pivot Table ka use kya hai?",
-    options: ["Large data ko summarize aur analyze karna", "Text bold karna", "Document print karna", "Image insert karna"],
-    answer: "Large data ko summarize aur analyze karna"
+    question: "What is the output of the calc expression is = 100/10/2 ?",
+    options: ["5","25","50","200"],
+    answer: "5"
   },
   {
     id: 84,
@@ -518,14 +518,14 @@ window. questions = [
   {
     id: 87,
     question: "LibreOffice Calc mein Freeze Rows/Columns ka use kya hai?",
-    options: ["Selected rows ya columns ko scrolling ke dauran visible rakhna", "Data delete karna", "Formula calculate karna", "Sheet print karna"],
+    options: ["Formula calculate karna", "Data delete karna", "Selected rows ya columns ko scrolling ke dauran visible rakhna", "Sheet print karna"],
     answer: "Selected rows ya columns ko scrolling ke dauran visible rakhna"
   },
   {
     id: 88,
-    question: "LibreOffice Writer mein Footnote insert karne ka option kahan hota hai?",
-    options: ["Insert menu", "Tools menu", "Window menu", "Help menu"],
-    answer: "Insert menu"
+    question: "The combination of the column letter and row number for  a cell in an Calc spreadsheet is called..?",
+    options: ["Cell Refrence", "None of these", "Cells row and column", "cells"],
+    answer: "Cell Refrence"
   },
   {
     id: 89,
@@ -553,9 +553,9 @@ window. questions = [
   },
   {
     id: 93,
-    question: "LibreOffice Calc mein Sheet ko rename karne ke liye kya kiya ja sakta hai?",
-    options: ["Sheet tab par double-click karna", "Formula bar par click karna", "Status bar par click karna", "Name Box ko clear karna"],
-    answer: "Sheet tab par double-click karna"
+    question: "What is the maximum number of cell per spreadsheet in calc?",
+    options: ["6000","1000","10485076","1073741824"],
+    answer: "1073741824"
   },
   {
     id: 94,
@@ -584,8 +584,8 @@ window. questions = [
   {
     id: 98,
     question: "LibreOffice Writer mein Ctrl + Shift + C ka use kya hai?",
-    options: ["Formatting copy karna", "Text copy karna", "Text cut karna", "Document save karna"],
-    answer: "Formatting copy karna"
+    options: ["Text copy karna", "Text copy with formatting", "Document copy"],
+    answer: "Text copy with formatting"
   },
   {
     id: 99,
@@ -595,9 +595,9 @@ window. questions = [
   },
   {
     id: 100,
-    question: "LibreOffice Writer aur Calc mein Undo ka common shortcut kya hai?",
-    options: ["Ctrl + Z", "Ctrl + Y", "Ctrl + P", "Ctrl + O"],
-    answer: "Ctrl + Z"
+    question: "What is the maximum zoom percentage in LibreOffice Calc ?",
+    options: ["600%", "400%", "500%","None of these",],
+    answer: "400%"
   }
 ];
 
